@@ -4,6 +4,8 @@ description: 'AiGuru What If You Were Born — by AiGuru (Hariz Gabeljic). V3.1 
 ---
 # aiguru-what-if-born (V3.1)
 
+**LANGUAGE RULE (AiGuru = Bosnian):** This is the AiGuru version. Narration, on-screen text, title, description, and thumbnail text are in Bosnian unless the user explicitly asks for another language in that request. For English videos, the user uses the separate Folkford version (folkford-what-if-born).
+
 Build broadcast-grade 16:9 1080p 30fps "What If You Were Born as ___?" animated life-story videos using a hybrid pipeline: a **AiGuru 10-chapter viral script engine** paired with style-locked AI layered 2D comic art driven by a deterministic Python 2.5D camera, anchor-locked UI, spatial-physics, atmospheric FX, 6-frame Whip-Pan transitions, real sidechain audio compositing, and Stage 6 viral split-screen thumbnail generation (`scripts/`).
 
 ## When to Use
